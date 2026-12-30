@@ -1,2 +1,2 @@
 # Landing-page
-Add Landing Page Project
+A Landing Page created Using HTML,CSS,and JavaScript
